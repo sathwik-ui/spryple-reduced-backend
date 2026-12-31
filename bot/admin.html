@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>SpryBot admin (sample)</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{font:15px system-ui;margin:0;background:#f4f6fb;color:#1c2540}header{background:#1c2a4a;color:#fff;padding:12px 20px}main{max-width:900px;margin:16px auto;padding:0 16px}
+section{background:#fff;border-radius:8px;padding:14px 18px;margin-bottom:14px;box-shadow:0 1px 3px #0002}h2{margin:0 0 8px;font-size:16px}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:4px 8px;border-bottom:1px solid #eee}
+button{padding:6px 12px;border:1px solid #1c2a4a;background:#fff;border-radius:6px;cursor:pointer}button.on{background:#1c2a4a;color:#fff}.muted{color:#667}.bar{display:inline-block;background:#2aa;height:10px;vertical-align:middle}</style></head><body>
+<header><b>SpryBot admin</b> (sample data) &nbsp; <span id="who" class="muted"></span></header>
+<main id="app"><section><h2>Sign in as an admin of the sample company</h2><button onclick="login()">Kiran (Admin)</button> <button onclick="login('asha')">Asha (Employee, to see it refused)</button> <span id="msg" role="alert"></span></section></main>
+<script>
+let tok="";const $=(h)=>{document.getElementById("app").innerHTML=h};const esc=(s)=>String(s).replace(/[&<>"]/g,(c)=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const api=(m,p,b)=>fetch("/botApi"+p,{method:m,headers:{"Content-Type":"application/json",Authorization:tok},body:b?JSON.stringify(b):undefined}).then(async(r)=>({ok:r.ok,d:await r.json()}));
+async function login(n="kiran"){const r=await fetch("/commonApi/emp_login",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:n+"@x.y",companyName:"democorp"})}).then(r=>r.json());tok=r.token;document.getElementById("who").textContent="signed in as "+n;load()}
+async function load(){const r=await api("GET","/report");if(!r.ok){$("<section role=alert><h2>"+esc(r.d.message)+"</h2><button onclick='location.reload()'>Back</button></section>");return}const d=r.d,days=Object.entries(d.byDay).sort(),mx=Math.max(1,...days.map(x=>x[1]));
+$(`<section><h2>SpryBot is <b>${d.enabled?"ON":"OFF"}</b> for this company</h2><button class="${d.enabled?"on":""}" onclick="sw(true)">On</button> <button class="${d.enabled?"":"on"}" onclick="sw(false)">Off</button></section>
+<section><h2>Usage, last ${d.days} days: ${d.questions} questions</h2><table>${days.map(([k,v])=>`<tr><td>${k}</td><td><span class=bar style="width:${v/mx*200}px"></span> ${v}</td></tr>`).join("")||"<tr><td class=muted>No questions yet</td></tr>"}</table>
+<p class=muted>By answer type: ${Object.entries(d.byTool).map(([k,v])=>esc(k)+" "+v).join(", ")||"-"}</p><p>Thumbs up ${d.feedback.up} / down ${d.feedback.down}</p></section>
+<section><h2>Questions the bot could not answer</h2><table>${d.unanswered.map(u=>`<tr><td>${esc(u.question)}</td><td>${u.count}x</td></tr>`).join("")||"<tr><td class=muted>None</td></tr>"}</table></section>
+<section><h2>Answers marked thumbs down</h2><table>${d.thumbsDown.map(u=>`<tr><td>${esc(u.question||"")}</td><td class=muted>${esc(u.tool)}</td></tr>`).join("")||"<tr><td class=muted>None</td></tr>"}</table></section>
+<section><h2>Company documents</h2><table>${d.documents.map(x=>`<tr><td>${esc(x.title)}</td><td class=muted>${x.chars} chars</td><td><button onclick="rm('${esc(x.id)}')">Remove</button></td></tr>`).join("")||"<tr><td class=muted>None</td></tr>"}</table>
+<p><input id=t placeholder="Title" aria-label="Title"> <br><textarea id=x rows=3 cols=60 placeholder="Paste the policy text" aria-label="Policy text"></textarea><br><button onclick="add()">Add document</button> <span id=msg role=alert></span></p></section>`)}
+async function sw(v){await api("POST","/settings",{enabled:v});load()}
+async function rm(id){await api("DELETE","/docs/"+encodeURIComponent(id));load()}
+async function add(){const r=await api("POST","/docs",{title:document.getElementById("t").value,text:document.getElementById("x").value});if(r.ok)load();else document.getElementById("msg").textContent=r.d.message}
+</script></body></html>

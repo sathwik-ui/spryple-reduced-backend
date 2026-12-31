@@ -1,0 +1,8 @@
+{
+ "note": "Routes that exist in the app but must not be offered by the bot. compoff-approval: its guard sends anyone without that menu entry to Login (managers approve comp off on /LeaveManagement/ManagerDashboard, Pending Comp Off tab). PendingCompoff: a tab of that dashboard, not in the menu. CrmAddClient: a pop-up component that needs a dialog; the Add Client button is on the client list screens.",
+ "routes": [
+  "/LeaveManagement/compoff-approval",
+  "/LeaveManagement/PendingCompoff",
+  "/Crm/CrmAddClient"
+ ]
+}

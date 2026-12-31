@@ -1,0 +1,285 @@
+{
+  "/payroll/employeetaxregimeselection": [
+    "choose old or new tax regime",
+    "select tax regime",
+    "change my tax regime"
+  ],
+  "/payroll/houseproperty": [
+    "declare house property",
+    "home loan interest declaration"
+  ],
+  "/payroll/annualrent": [
+    "declare house rent paid for HRA",
+    "rent declaration",
+    "enter my annual rent for HRA exemption"
+  ],
+  "/payroll/addpreviouscompanypayment": [
+    "add income from my previous employer",
+    "previous employer salary and tax details",
+    "previous company income for tax"
+  ],
+  "/payroll/employeeitdeclaration": [
+    "submit IT declaration",
+    "investment declaration for tax saving",
+    "declare 80C investments"
+  ],
+  "/payroll/employeeform16": [
+    "download form 16",
+    "get my form 16 for the tax year"
+  ],
+  "/payroll/payslips": [
+    "download my payslip",
+    "see my salary slip",
+    "view payslip for a month"
+  ],
+  "/ems/employee-profile": [
+    "view my profile",
+    "see my reporting manager",
+    "who is my reporting manager",
+    "view my department and designation",
+    "update my personal details"
+  ],
+  "/leavemanagement/editprofile": [
+    "edit my profile",
+    "update my address phone number"
+  ],
+  "/leavemanagement/leave-policies-view": [
+    "where are the leave policies",
+    "see leave policy",
+    "view company leave rules"
+  ],
+  "/admin/ems-policies": [
+    "where are the company policies",
+    "read company policies",
+    "hr policies documents"
+  ],
+  "/claims/userclaimrequest": [
+    "raise a claim",
+    "submit a claim for travel expenses",
+    "apply for expense claim",
+    "claim travel expenses",
+    "new claim request"
+  ],
+  "/claims/employee/claimsdashboard": [
+    "see my claim status",
+    "check my claims status",
+    "my claims dashboard",
+    "track my claims"
+  ],
+  "/claims/claimspaymentreceipt": [
+    "claim payment receipt",
+    "download claim payment receipt"
+  ],
+  "/claims/manager/claimsapprovals": [
+    "approve claims",
+    "approve my team's claims"
+  ],
+  "/claims/finance/claimsapprovals": [
+    "finance approve claims",
+    "pay approved claims"
+  ],
+  "/reimbursement/reimbursementrequest": [
+    "submit a reimbursement request",
+    "apply for reimbursement",
+    "reimburse my bill",
+    "raise reimbursement"
+  ],
+  "/reimbursement/reimbursementapprove": [
+    "approve reimbursement requests"
+  ],
+  "/timesheet/timesheet-entry": [
+    "fill my timesheet",
+    "enter timesheet hours",
+    "submit my weekly timesheet",
+    "log hours on a project"
+  ],
+  "/timesheet/timesheet-approvals": [
+    "approve timesheets",
+    "approve my team's timesheets"
+  ],
+  "/timesheet/summaryreport-employee": [
+    "my timesheet summary report",
+    "see my timesheet report"
+  ],
+  "/asset/requestasset": [
+    "request a laptop",
+    "request an asset",
+    "i need a new laptop",
+    "ask for a monitor or mouse"
+  ],
+  "/asset/myassets": [
+    "see my assets",
+    "which assets are assigned to me",
+    "my laptop and equipment"
+  ],
+  "/asset/raiseticket": [
+    "raise a ticket for a broken laptop",
+    "report a faulty asset",
+    "asset repair request",
+    "my laptop is not working"
+  ],
+  "/admin/employee_ticket": [
+    "raise a support ticket",
+    "create a helpdesk ticket",
+    "contact support",
+    "report a problem in the app"
+  ],
+  "/admin/ticket_dashboard": [
+    "see my tickets",
+    "ticket status"
+  ],
+  "/learning/courselist": [
+    "take my assigned course",
+    "see my courses",
+    "start a course",
+    "where do I learn"
+  ],
+  "/learning/certificates": [
+    "see my certificates",
+    "download my course certificate"
+  ],
+  "/learning/lmsempdashboard": [
+    "my learning dashboard"
+  ],
+  "/crm/emp/crmclientlist": [
+    "see my clients",
+    "list of my clients"
+  ],
+  "/crm/crmaddclient": [
+    "add a new client in CRM",
+    "create a new client",
+    "add a customer"
+  ],
+  "/crm/emp/crmtourplan": [
+    "submit my tour plan",
+    "plan my client visits",
+    "create a tour plan"
+  ],
+  "/admin/invoicehistory": [
+    "where can I see invoices",
+    "download subscription invoices",
+    "invoice history"
+  ],
+  "/admin/product-admin-invoicehistory": [
+    "invoices of all clients"
+  ],
+  "/admin/upgrade-plan": [
+    "upgrade subscription plan",
+    "upgrade our plan",
+    "change subscription plan"
+  ],
+  "/admin/subscription-cancel": [
+    "cancel our subscription"
+  ],
+  "/admin/add-renewal-users": [
+    "add users to our subscription",
+    "renew subscription users"
+  ],
+  "/leavemanagement/optional-holiday-request": [
+    "apply for optional holiday",
+    "request an optional holiday",
+    "optional holiday booking"
+  ],
+  "/leavemanagement/leavesforcancellation": [
+    "cancel my leave",
+    "i want to cancel my leave",
+    "withdraw a leave request"
+  ],
+  "/leavemanagement/usercompoff": [
+    "request comp off",
+    "apply compensatory off",
+    "i worked on a holiday, get comp off"
+  ],
+  "/attendance/permissionsrequest": [
+    "apply for permission",
+    "short leave for a few hours",
+    "request permission hours",
+    "apply for a two hour permission"
+  ],
+  "/attendance/extraworkhours": [
+    "claim extra work hours",
+    "i worked extra hours",
+    "overtime request"
+  ],
+  "/attendance/shift-change-request": [
+    "request a shift change",
+    "change my shift"
+  ],
+  "/admin/holidays": [
+    "add a holiday",
+    "create holiday list",
+    "set company holidays"
+  ],
+  "/ems/employee-profile": [
+    "edit my bank details", "update my bank account", "change my address", "change my phone number", "update emergency contact", "my personal details", "change my photo"
+  ],
+  "/leavemanagement/leavehistory": [
+    "approve leave", "approve leave requests", "approve team leave", "leave approvals", "pending leave requests", "reject leave", "approve or reject leave of my team"
+  ],
+  "/admin/announcement": [
+    "set up announcements", "announcements", "create an announcement", "company announcements", "send a notice to everyone"
+  ],
+  "/timesheet/client-master": [
+    "add a client", "create a client", "new client", "client master", "manage clients"
+  ],
+  "/attendance/monthlydetailreport": [
+    "my monthly attendance report", "monthly attendance report", "monthly detail report", "attendance report for the month", "my attendance report"
+  ],
+  "/payroll/taxexemptionapprovals": [
+    "approve tax declarations", "approve tax exemption", "approve tds declarations", "team tax declarations", "tds approvals"
+  ],
+  "/admin/designation": [
+    "add designation", "add designations", "create a designation", "new job title", "job titles", "manage designations"
+  ],
+  "/admin/shift": [
+    "create a shift",
+    "add shift timings",
+    "configure shifts"
+  ],
+  "/admin/rolespermissions": [
+    "give a user a role",
+    "assign roles and permissions",
+    "change user permissions"
+  ],
+  "/admin/companylogo": [
+    "upload the company logo",
+    "change company logo"
+  ],
+  "/admin/adminweekoffconfiguration": [
+    "configure weekly offs",
+    "set weekly off days",
+    "set week off for the company"
+  ],
+  "/admin/announcement": [
+    "post an announcement",
+    "send a company announcement",
+    "publish a notice"
+  ],
+  "/payroll/monthlypayroll": [
+    "run monthly payroll",
+    "process payroll",
+    "generate salary for the month"
+  ],
+  "/payroll/epf": [
+    "set up PF",
+    "configure provident fund"
+  ],
+  "/payroll/esi": [
+    "set up ESI",
+    "configure employee state insurance"
+  ],
+  "/payroll/paygroup": [
+    "create a pay group",
+    "add pay group"
+  ],
+  "/payroll/tdsrules": [
+    "configure TDS rules",
+    "set tax deduction rules"
+  ],
+  "/admin/holiday": [
+    "see the holiday list",
+    "company holidays this year",
+    "holiday calendar",
+    "list of holidays"
+  ]
+}

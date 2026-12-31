@@ -1,0 +1,1186 @@
+[
+ {
+  "id": "faq-0",
+  "company": "*",
+  "title": "Employee Management System - How can I configure company-wide HR policies?",
+  "text": "How can I configure company-wide HR policies? As a Super Admin login, Go to Employee Management> Admin> Select HR Policies > Add/Edit policies applicable across the organization.",
+  "minRole": "SuperAdmin",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-1",
+  "company": "*",
+  "title": "Employee Management System - How do I define departments, designations, and work locations?",
+  "text": "How do I define departments, designations, and work locations? As a Super Admin login, Go to Employee Management> Admin> Select Departments/Designations/Locations.",
+  "minRole": "SuperAdmin",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-2",
+  "company": "*",
+  "title": "Employee Management System - How can I manage company holiday calendars?",
+  "text": "How can I manage company holiday calendars? As a Super Admin login, Go to Employee Management> Admin > Select Holidays > Create Holiday Calendar and assign to locations.",
+  "minRole": "SuperAdmin",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-3",
+  "company": "*",
+  "title": "Employee Management System - How can I add different locations of the Organization?",
+  "text": "How can I add different locations of the Organization? As a Super Admin login, Go to Employee Management> Admin > Select Work Location> Add Locations",
+  "minRole": "SuperAdmin",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-4",
+  "company": "*",
+  "title": "Employee Management System - Where can I create a Username for an employee?",
+  "text": "Where can I create a Username for an employee? As a Super Admin login, Go to Employee Management> Admin > Select Users Login> Enter Username and Submit",
+  "minRole": "SuperAdmin",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-5",
+  "company": "*",
+  "title": "Employee Management System - How do I add or update company profile information?",
+  "text": "How do I add or update company profile information? As an admin login, Go to Employee Management> Admin > Select Company Information",
+  "minRole": "Admin",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-6",
+  "company": "*",
+  "title": "Employee Management System - How do I create and manage departments and designations?",
+  "text": "How do I create and manage departments and designations? As an admin login, Go to Employee Management> Admin > Select Departments/Designations > Add or modify as needed.",
+  "minRole": "Admin",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-7",
+  "company": "*",
+  "title": "Employee Management System - How do I configure work shifts?",
+  "text": "How do I configure work shifts? As an admin login, Go to Employee Management > Admin > Select Shift Configuration > Create a New Shift > Save Shift > Shifts are displayed for Manager to assign shifts to employees",
+  "minRole": "Admin",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-8",
+  "company": "*",
+  "title": "Employee Management System - How can I manage location-based holidays?",
+  "text": "How can I manage location-based holidays? As an admin login, Go to Employee Management > Admin > Select Holidays > Click on add button > Add holidays by selecting location, Date, Holiday Type, Holiday Name > Save",
+  "minRole": "Admin",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-9",
+  "company": "*",
+  "title": "Employee Management System - How Can I update employee Username and Password ?",
+  "text": "How Can I update employee Username and Password ? As an Admin login, Go to Employee Management >Admin> Select Employee Password Reset Screen > Select Employee Name and Update Username or Password",
+  "minRole": "Admin",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-10",
+  "company": "*",
+  "title": "Employee Management System - How do I view and manage my team’s employee details?",
+  "text": "How do I view and manage my team’s employee details? As an HR Manager login, Go to Employee Management > HR Manager> Select Employee Directory> Select any Employee and view/update the details",
+  "minRole": "Manager",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-11",
+  "company": "*",
+  "title": "Employee Management System - How do I assign managers or mentors to new employees?",
+  "text": "How do I assign managers or mentors to new employees? As an HR Manager login, Go to Employee Management > HR Manager> Select Employee Directory> Select any Employee and assign managers or mentors to new employees",
+  "minRole": "Manager",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-12",
+  "company": "*",
+  "title": "Employee Management System - How can I track induction and training completion for my team?",
+  "text": "How can I track induction and training completion for my team? As an HR Manager login, Go to Employee Management > HR Manager> Select Induction Program > Induction Status or Training Logs.",
+  "minRole": "Manager",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-13",
+  "company": "*",
+  "title": "Employee Management System - How do I set up and assign induction programs?",
+  "text": "How do I set up and assign induction programs? As an HR Manager login, Go to Employee Management > HR Manager> Select Induction Program > Create induction steps and assign to new joiners.",
+  "minRole": "Manager",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-14",
+  "company": "*",
+  "title": "Employee Management System - How can I manage onboarding checklists across branches?",
+  "text": "How can I manage onboarding checklists across branches? As an HR Manager login, Go to Employee Management > HR Manager> Select Onboarding Checklist > map them to branch-wise templates.",
+  "minRole": "Manager",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-15",
+  "company": "*",
+  "title": "Employee Management System - How can I update employee records in bulk?",
+  "text": "How can I update employee records in bulk? As an HR Manager login, Go to Employee Management > HR Manager> Select Excel Upload > Select template > Upload filled sheet.",
+  "minRole": "Manager",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-16",
+  "company": "*",
+  "title": "Employee Management System - How can I update my personal information?",
+  "text": "How can I update my personal information? As an Employee login, Go to Employee Management> Select My Profile > Edit and submit.",
+  "minRole": "Employee",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-17",
+  "company": "*",
+  "title": "Employee Management System - How do I view my department, designation, and reporting manager?",
+  "text": "How do I view my department, designation, and reporting manager? As an Employee login, Go to Employee Management> Select My Profile> view in work information and in Personal information",
+  "minRole": "Employee",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-18",
+  "company": "*",
+  "title": "Employee Management System - Where can I track my onboarding tasks?",
+  "text": "Where can I track my onboarding tasks? As an Employee login, Go to Employee Management> Select Onboarding Checklist> View checkList",
+  "minRole": "Employee",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-19",
+  "company": "*",
+  "title": "Employee Management System - How do I upload documents required for verification?",
+  "text": "How do I upload documents required for verification? As an Employee login, Go to Employee Management> Select My Profile> Documents > Upload required files and submit.",
+  "minRole": "Employee",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-20",
+  "company": "*",
+  "title": "Employee Management System - How to check Induction program details?",
+  "text": "How to check Induction program details? As an Employee login, Go to Employee Management> Select Onboarding Checklist> Check Induction Program",
+  "minRole": "Employee",
+  "module": "Employee Management System"
+ },
+ {
+  "id": "faq-21",
+  "company": "*",
+  "title": "Attendance Management System - How can I track different locations' attendance?",
+  "text": "How can I track different locations' attendance? As a Super Admin login, Go to Attendance Management> Select Monthly Attendance Report> select Locations and Manager",
+  "minRole": "SuperAdmin",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-22",
+  "company": "*",
+  "title": "Attendance Management System - How to check employee shifts across all branches?",
+  "text": "How to check employee shifts across all branches? As a Super Admin login, Go to Attendance Management> Select Monthly Shifts Report> Select Locations, Managers and Date",
+  "minRole": "SuperAdmin",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-23",
+  "company": "*",
+  "title": "Attendance Management System - Can I integrate biometric or face-recognition devices?",
+  "text": "Can I integrate biometric or face-recognition devices? As a Super Admin login, Go to Attendance Management> Admin > Select Mapping id’s > Map Employee ID and Biometric Id.",
+  "minRole": "SuperAdmin",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-24",
+  "company": "*",
+  "title": "Attendance Management System - How can I track attendance analytics for the entire company?",
+  "text": "How can I track attendance analytics for the entire company? As a Super Admin login, Go to Attendance Management> Super Admin> Select Attendance Summary > Filter by date/location/shift.",
+  "minRole": "SuperAdmin",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-25",
+  "company": "*",
+  "title": "Attendance Management System - How can I track different location employees punch records?",
+  "text": "How can I track different location employees punch records? As a Super Admin login, Go to Attendance Management> Select Punch Summary Report> Select Locations, Managers and Dates",
+  "minRole": "SuperAdmin",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-26",
+  "company": "*",
+  "title": "Attendance Management System - How can I assign shifts to employees in bulk?",
+  "text": "How can I assign shifts to employees in bulk? As an admin login, Go to Attendance Management> Admin > Shift Configuration> Assign by department.",
+  "minRole": "Admin",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-27",
+  "company": "*",
+  "title": "Attendance Management System - Can I configure Extra days and penalty days for different designations?",
+  "text": "Can I configure Extra days and penalty days for different designations? Yes, As an admin login, Go to Attendance Management> Admin> Select Extra days slab configuration",
+  "minRole": "Admin",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-28",
+  "company": "*",
+  "title": "Attendance Management System - Can I define different shift rules for different teams?",
+  "text": "Can I define different shift rules for different teams? Yes, As an admin login, Go to Attendance Management> Admin > Shift Configuration>> select separate shifts and assign accordingly.",
+  "minRole": "Admin",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-29",
+  "company": "*",
+  "title": "Attendance Management System - How can I assign WeekOffs to employees in bulk?",
+  "text": "How can I assign WeekOffs to employees in bulk? As an admin login, Go to Attendance Management> Admin > Weekoff Configuration> Assign by department.",
+  "minRole": "Admin",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-30",
+  "company": "*",
+  "title": "Attendance Management System - Where can I check employees shift?",
+  "text": "Where can I check employees shift? As an admin login, Go to Attendance Management> Admin > Shift Wise Report? View by date range",
+  "minRole": "Admin",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-31",
+  "company": "*",
+  "title": "Attendance Management System - How do I track attendance of my team members?",
+  "text": "How do I track attendance of my team members? As a Manager login, Go to Attendance Management> Manager> Check in Dashboard",
+  "minRole": "Manager",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-32",
+  "company": "*",
+  "title": "Attendance Management System - Can I approve attendance regularization requests?",
+  "text": "Can I approve attendance regularization requests? Yes, As a Manager Login, Go to Attendance Management> Manager> Select Attendance Regularization screen and Approve the requests.",
+  "minRole": "Manager",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-33",
+  "company": "*",
+  "title": "Attendance Management System - Is Manager can regularize employee attendance?",
+  "text": "Is Manager can regularize employee attendance? As a Manager login, Go to Attendance Management> Manager> Attendance Regularization> regularize Half day, Full day.",
+  "minRole": "Manager",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-34",
+  "company": "*",
+  "title": "Attendance Management System - How can I verify team check-in/check-out logs?",
+  "text": "How can I verify team check-in/check-out logs? As a Manager Login, Go to Attendance Management> Manager> Select Punch Summary screen> View and Download.",
+  "minRole": "Manager",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-35",
+  "company": "*",
+  "title": "Attendance Management System - Can I apply attendance Behalf of an Employee?",
+  "text": "Can I apply attendance Behalf of an Employee? As a Manager Login, Go to Attendance Management> Manager> Select Request Behalf of Employee> Select employee, date and Submit",
+  "minRole": "Manager",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-36",
+  "company": "*",
+  "title": "Attendance Management System - How do I view late attendance and early outs?",
+  "text": "How do I view late attendance and early outs? As a Manager Login, Go to Attendance Management> Manager> Select Late Attendance > Filter by Date > Export if needed.",
+  "minRole": "Manager",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-37",
+  "company": "*",
+  "title": "Attendance Management System - How can I regularize missed punches?",
+  "text": "How can I regularize missed punches? As a Manager Login, Go to Attendance Management> Manager> Select Attendance Regularization > Approve or Reject.",
+  "minRole": "Manager",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-38",
+  "company": "*",
+  "title": "Attendance Management System - How can I check my daily attendance status?",
+  "text": "How can I check my daily attendance status? As an Employee login, Go to Attendance Management > Select Monthly detailed report",
+  "minRole": "Employee",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-39",
+  "company": "*",
+  "title": "Attendance Management System - How do I apply for regularization of missed punches?",
+  "text": "How do I apply for regularization of missed punches? As an Employee login, Go to Attendance Management > Attendance Regularization > Select Date & Reason > Submit.",
+  "minRole": "Employee",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-40",
+  "company": "*",
+  "title": "Attendance Management System - Where can I see my punch-in and punch-out times?",
+  "text": "Where can I see my punch-in and punch-out times? As an Employee login, Go to Attendance Management  > Dashboard > Check in/out time.",
+  "minRole": "Employee",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-41",
+  "company": "*",
+  "title": "Attendance Management System - Can I see my shift schedule for the month?",
+  "text": "Can I see my shift schedule for the month? As an Employee login, Go to Attendance Management  > Dashboard> Shift Details.",
+  "minRole": "Employee",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-42",
+  "company": "*",
+  "title": "Attendance Management System - Where can I apply for a Permission request?",
+  "text": "Where can I apply for a Permission request? As an Employee login, Go to Attendance Management  > Select Permission Request> Enter Permission Hours and Submit",
+  "minRole": "Employee",
+  "module": "Attendance Management System"
+ },
+ {
+  "id": "faq-43",
+  "company": "*",
+  "title": "Leave Management System - How do I define leave types and rules?",
+  "text": "How do I define leave types and rules? As a Super Admin login, Go to Leave Management> Admin> Select Leave Policies > Add/Edit Leave Types and configure rules (carry forward, encashment, eligibility, etc.)",
+  "minRole": "SuperAdmin",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-44",
+  "company": "*",
+  "title": "Leave Management System - Can I set Past days allowed for leaves?",
+  "text": "Can I set Past days allowed for leaves? As a Super Admin login, Go to Leave Management> Admin> Leave Policies> Configure rule value.",
+  "minRole": "SuperAdmin",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-45",
+  "company": "*",
+  "title": "Leave Management System - Can I set up holiday and leave overlap rules?",
+  "text": "Can I set up holiday and leave overlap rules? Yes, configure it under Leave Rules in Leave Management",
+  "minRole": "SuperAdmin",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-46",
+  "company": "*",
+  "title": "Leave Management System - How do I view company-wide leave utilization analytics?",
+  "text": "How do I view company-wide leave utilization analytics? As a Super Admin login, Go to Leave Management> HR Manager> Monthly Leaves Report",
+  "minRole": "SuperAdmin",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-47",
+  "company": "*",
+  "title": "Leave Management System - How can I enable leave encashment or carry-forward?",
+  "text": "How can I enable leave encashment or carry-forward? As a Super Admin login, Go to Leave Management> Admin> Select Leave Policies > Encashment/Carry Forward toggle.",
+  "minRole": "SuperAdmin",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-48",
+  "company": "*",
+  "title": "Leave Management System - Where can I add different leave types?",
+  "text": "Where can I add different leave types? As an Admin login, Go to Leave Management> Admin> Select Leave Policies > Add Leave types",
+  "minRole": "Admin",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-49",
+  "company": "*",
+  "title": "Leave Management System - Can I approve or reject leave requests?",
+  "text": "Can I approve or reject leave requests? If assigned rights, Go to Leave Management> Dashboard> Pending Requests> Approve/Reject leaves",
+  "minRole": "Admin",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-50",
+  "company": "*",
+  "title": "Leave Management System - How do I manage restricted or optional holidays?",
+  "text": "How do I manage restricted or optional holidays? Under Attendance > Holidays > Create Restricted Holidays List.",
+  "minRole": "Admin",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-51",
+  "company": "*",
+  "title": "Leave Management System - Can I add custom leave types?",
+  "text": "Can I add custom leave types? As an Admin login, Go to Leave Management> Admin> Select Leave Policies > Add New Leave Type",
+  "minRole": "Admin",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-52",
+  "company": "*",
+  "title": "Leave Management System - Where can I add event based leaves?",
+  "text": "Where can I add event based leaves? As an Admin login, Go to Leave Management> Admin> Select Leave Policies > Add Marriage Leave, Maternity Leave, Paternity Leave.",
+  "minRole": "Admin",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-53",
+  "company": "*",
+  "title": "Leave Management System - How do I approve or reject leave requests from my team?",
+  "text": "How do I approve or reject leave requests from my team? As a manager login, Go to Leave Management > Manager> Dashboard> Pending Requests> Review and Approve/Reject.",
+  "minRole": "Manager",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-54",
+  "company": "*",
+  "title": "Leave Management System - Can I view my team’s leave calendar?",
+  "text": "Can I view my team’s leave calendar? Yes, as a manager login, Go to Leave Management > Manager> Dashboard> Users Leave List",
+  "minRole": "Manager",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-55",
+  "company": "*",
+  "title": "Leave Management System - How do I track leave trends for my department?",
+  "text": "How do I track leave trends for my department? As a manager login, Go to Leave Management > Manager> Leave Summary Report",
+  "minRole": "Manager",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-56",
+  "company": "*",
+  "title": "Leave Management System - Can I apply Leave Behalf of an Employee?",
+  "text": "Can I apply Leave Behalf of an Employee? As a Manager Login, Go to Leave Management> Manager> Select Request on Behalf of Employee> Select employee, leave type, date and Submit",
+  "minRole": "Manager",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-57",
+  "company": "*",
+  "title": "Leave Management System - How can I apply leaves on behalf of employees?",
+  "text": "How can I apply leaves on behalf of employees? As a manager login, Go to Leave Management > Manager> Request Behalf of Employee> Select Employee and Fill Details.",
+  "minRole": "Manager",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-58",
+  "company": "*",
+  "title": "Leave Management System - How do I apply for leave?",
+  "text": "How do I apply for leave? As an Employee Login, Go to Leave Management > Leave Request> Apply Leave > Choose Type, Dates, and Reason > Submit.",
+  "minRole": "Employee",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-59",
+  "company": "*",
+  "title": "Leave Management System - Where can I see my leave balance and history?",
+  "text": "Where can I see my leave balance and history? As an Employee Login, Go to Leave Management> Leave Balance & History.",
+  "minRole": "Employee",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-60",
+  "company": "*",
+  "title": "Leave Management System - Can I cancel or modify my leave request?",
+  "text": "Can I cancel or modify my leave request? Yes, Go to Leave Management  > Leave History> Edit or Cancel.",
+  "minRole": "Employee",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-61",
+  "company": "*",
+  "title": "Leave Management System - How do I apply for optional or restricted holidays?",
+  "text": "How do I apply for optional or restricted holidays? As an Employee Login, Go to Leave Management> Optional Holidays > Apply.",
+  "minRole": "Employee",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-62",
+  "company": "*",
+  "title": "Leave Management System - Whom should I contact for leave-related issues?",
+  "text": "Whom should I contact for leave-related issues? Consult your HR",
+  "minRole": "Employee",
+  "module": "Leave Management System"
+ },
+ {
+  "id": "faq-63",
+  "company": "*",
+  "title": "Payroll Management System - How do I see the Employees paygroup details of the Organization?",
+  "text": "How do I see the Employees paygroup details of the Organization? As a Super Admin login, Go to Payroll Management> Super Admin>  Select Employee Paygroup List.",
+  "minRole": "SuperAdmin",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-64",
+  "company": "*",
+  "title": "Payroll Management System - How do I configure the payroll cycle for the organization?",
+  "text": "How do I configure the payroll cycle for the organization? As a Finance Admin login, Go to Payroll Management> Finance Admin> Select Pay Schedule> configure payroll window",
+  "minRole": "Admin",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-65",
+  "company": "*",
+  "title": "Payroll Management System - How can I define earning and deduction components?",
+  "text": "How can I define earning and deduction components? As a Finance Admin login, Go to Payroll Management> Finance Admin> Pay Group> Create pay group with different Earnings and Deductions",
+  "minRole": "Admin",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-66",
+  "company": "*",
+  "title": "Payroll Management System - How can I enable statutory compliance like ESI, EPF and PT?",
+  "text": "How can I enable statutory compliance like ESI, EPF and PT? As a Finance Admin login, Go to Payroll Management> Finance Admin> Select EPF, ESI, PT",
+  "minRole": "Admin",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-67",
+  "company": "*",
+  "title": "Payroll Management System - How do I manage multiple pay groups across branches?",
+  "text": "How do I manage multiple pay groups across branches? As a Finance Admin login, Go to Payroll Management> Finance Admin> Pay Group> Create Pay Groups > Assign to employee",
+  "minRole": "Admin",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-68",
+  "company": "*",
+  "title": "Payroll Management System - How do I access payroll analytics and costing?",
+  "text": "How do I access payroll analytics and costing? As a Finance Admin login, Go to Payroll Management> Finance Admin> Payroll Dashboard > Payroll graph can view monthly wise for all branches or Payroll Detailed Report.",
+  "minRole": "Admin",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-69",
+  "company": "*",
+  "title": "Payroll Management System - How do I configure payroll policies for the organization?",
+  "text": "How do I configure payroll policies for the organization? As a Finance Admin login, Go to Payroll Management> Finance Admin> Payroll Policies > Edit payroll policies for based on organization",
+  "minRole": "Admin",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-70",
+  "company": "*",
+  "title": "Payroll Management System - How do I process monthly payroll?",
+  "text": "How do I process monthly payroll? As a Finance Manager login, Go to Payroll Management> Finance Manager> Monthly Payroll > Select Financial Year, Location and Employee> Select month > Validate Preview Salaries  > Generate.",
+  "minRole": "Manager",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-71",
+  "company": "*",
+  "title": "Payroll Management System - How can I generate payslips for employees?",
+  "text": "How can I generate payslips for employees? As a Finance Manager login, Go to Payroll Management> Finance Manager> Monthly Payroll > Select Financial Year, Location and Employee> Select month > Validate Preview Salaries  > Generate.",
+  "minRole": "Manager",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-72",
+  "company": "*",
+  "title": "Payroll Management System - Can I export payroll reports for finance reconciliation?",
+  "text": "Can I export payroll reports for finance reconciliation? Yes, use Reports > Payroll Export > Choose Format.",
+  "minRole": "Manager",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-73",
+  "company": "*",
+  "title": "Payroll Management System - Can I Reassign the paygroup to Employees?",
+  "text": "Can I Reassign the paygroup to Employees? Yes, As a Finance Manager login, Go to Payroll Management> Finance Manager> Reassign Paygroup> Select Employee and Enter CTC.",
+  "minRole": "Manager",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-74",
+  "company": "*",
+  "title": "Payroll Management System - Can I approve/Reject Employee Advance Salary Requests ?",
+  "text": "Can I approve/Reject Employee Advance Salary Requests ? Yes, As a Finance Manager login, Go to Payroll Management> Finance Manager> Advance Salary Approval, You can approve/Edit/Reject the employee advance salary",
+  "minRole": "Manager",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-75",
+  "company": "*",
+  "title": "Payroll Management System - Where can I view employee advance salary Recovery amount ?",
+  "text": "Where can I view employee advance salary Recovery amount ? As a Finance Manager login, Go to Payroll Management> Finance Manager> Advance Salary > Select Location > Select Month > Select Employee >here can see Uncleared and Recovered amounts",
+  "minRole": "Manager",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-76",
+  "company": "*",
+  "title": "Payroll Management System - How can I view my salary details and payslip?",
+  "text": "How can I view my salary details and payslip? As an Employee login, Go to Payroll Management> Payslips > View/Download.",
+  "minRole": "Employee",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-77",
+  "company": "*",
+  "title": "Payroll Management System - Where do I check deductions like PF, ESI, or loans?",
+  "text": "Where do I check deductions like PF, ESI, or loans? As an Employee login, Go to Payroll Management> Dashboard> Under Deduction section",
+  "minRole": "Employee",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-78",
+  "company": "*",
+  "title": "Payroll Management System - Where can I check my CTC?",
+  "text": "Where can I check my CTC? As an Employee login, Go to Payroll Management> CTC History> View Salary Components",
+  "minRole": "Employee",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-79",
+  "company": "*",
+  "title": "Payroll Management System - Can I request a salary advance or loan?",
+  "text": "Can I request a salary advance or loan? As an Employee login, Go to Payroll Management> Request Advance Salary",
+  "minRole": "Employee",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-80",
+  "company": "*",
+  "title": "Payroll Management System - How do I view or download my Form 16?",
+  "text": "How do I view or download my Form 16? As an Employee login, Go to Payroll Management> Form 16.",
+  "minRole": "Employee",
+  "module": "Payroll Management System"
+ },
+ {
+  "id": "faq-81",
+  "company": "*",
+  "title": "CRM - How do I configure CRM workflows and lead stages?",
+  "text": "How do I configure CRM workflows and lead stages? As a Super Admin login, Go to CRM Module > Sales Manager > Clients.",
+  "minRole": "SuperAdmin",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-82",
+  "company": "*",
+  "title": "CRM - Can I manage field agent access and roles?",
+  "text": "Can I manage field agent access and roles? As a Super Admin login, Go to CRM Module > Select employees > Select Role as Sales Executive",
+  "minRole": "SuperAdmin",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-83",
+  "company": "*",
+  "title": "CRM - How do I view company-wide sales performance?",
+  "text": "How do I view company-wide sales performance? As a Super Admin login, Go to CRM Module > Select Sales Manager> CRM Dashboard > Use filters to analyze by region/product.",
+  "minRole": "SuperAdmin",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-84",
+  "company": "*",
+  "title": "CRM - How do I control CRM data visibility for branches?",
+  "text": "How do I control CRM data visibility for branches? As a Super Admin login, Go to CRM Module > Sales Manager > Clients Report.",
+  "minRole": "SuperAdmin",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-85",
+  "company": "*",
+  "title": "CRM - Where can I check Client Associates ?",
+  "text": "Where can I check Client Associates ? As a Super Admin login, Go to CRM Module > Super Admin> Client Associate Report",
+  "minRole": "SuperAdmin",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-86",
+  "company": "*",
+  "title": "CRM - Can I create different Demo status types?",
+  "text": "Can I create different Demo status types? As an Admin login, Go to CRM Module> Sales Admin> Demo Status> Add Demo type",
+  "minRole": "Admin",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-87",
+  "company": "*",
+  "title": "CRM - Where can I create different status types?",
+  "text": "Where can I create different status types? As an Admin login, Go to CRM Module> Sales Admin> Status Master > Add Status types",
+  "minRole": "Admin",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-88",
+  "company": "*",
+  "title": "CRM - How can I add Qualification for Client Associates?",
+  "text": "How can I add Qualification for Client Associates? As a Super Admin login, Go to Sales Admin > Select Client Associate Types > Qualifications > Add Qualification > Submit.",
+  "minRole": "Admin",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-89",
+  "company": "*",
+  "title": "CRM - How do I configure reminders for follow-ups?",
+  "text": "How do I configure reminders for follow-ups? CRM > Dashboard > Add activities and followups.",
+  "minRole": "Admin",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-90",
+  "company": "*",
+  "title": "CRM - Can I inactive the demo status?",
+  "text": "Can I inactive the demo status? As an Admin login, Go to CRM Module> Sales Admin> Demo Status> Inactive the Demo status.",
+  "minRole": "Admin",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-91",
+  "company": "*",
+  "title": "CRM - How can I add Specializations for Client Associates?",
+  "text": "How can I add Specializations for Client Associates? As an Admin login, Go to Sales Admin > Select Client Associate Types > Qualifications > Add Specializations> Submit.",
+  "minRole": "Admin",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-92",
+  "company": "*",
+  "title": "CRM - How do I track leads and opportunities for my team?",
+  "text": "How do I track leads and opportunities for my team? As a Manager login, Go to CRM Module > Select Clients > View Status and Pipeline.",
+  "minRole": "Manager",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-93",
+  "company": "*",
+  "title": "CRM - Can I assign leads or reassign inactive ones?",
+  "text": "Can I assign leads or reassign inactive ones? As a Manager login, Go to CRM Module > Clients > Activites > lead can assign and reassign.",
+  "minRole": "Manager",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-94",
+  "company": "*",
+  "title": "CRM - How can I monitor follow-up compliance?",
+  "text": "How can I monitor follow-up compliance? As a Manager login, Go to CRM Module > Clients > Activites > Manager can see all follow-ups for client",
+  "minRole": "Manager",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-95",
+  "company": "*",
+  "title": "CRM - How do I review field visit logs?",
+  "text": "How do I review field visit logs? As a Manager login, Go to CRM Module > Select Sales Manager > Select Employee Tracking Log Report.",
+  "minRole": "Manager",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-96",
+  "company": "*",
+  "title": "CRM - How can I monitor agent activity?",
+  "text": "How can I monitor agent activity? As a Manager login, Go to CRM Module > Select Sales Manager > Select Employee Activity Report.",
+  "minRole": "Manager",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-97",
+  "company": "*",
+  "title": "CRM - How do I add a new lead or opportunity?",
+  "text": "How do I add a new lead or opportunity? As an Employee login, Go to CRM Module > Employee Dashboard > Add Client > Fill all required details > Submit.",
+  "minRole": "Employee",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-98",
+  "company": "*",
+  "title": "CRM - Where can I see my assigned leads?",
+  "text": "Where can I see my assigned leads? As an Employee login, Go to CRM Module > Employee Dashboard > Follow-ups/Activities.",
+  "minRole": "Employee",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-99",
+  "company": "*",
+  "title": "CRM - How do I update lead status after a call/visit?",
+  "text": "How do I update lead status after a call/visit? As an Employee login, Go to CRM Module > Client List > Select Client > Add Activity",
+  "minRole": "Employee",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-100",
+  "company": "*",
+  "title": "CRM - Can I schedule follow-ups and set reminders?",
+  "text": "Can I schedule follow-ups and set reminders? As an Employee login, Go to CRM Module > Client List > Select Client > Add Activity > Select follow-up date and follow-up time and required fields > Submit.",
+  "minRole": "Employee",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-101",
+  "company": "*",
+  "title": "CRM - Where can I check travel Approvals?",
+  "text": "Where can I check travel Approvals? As an Employee login, Go to CRM Module> Select Travel Approvals",
+  "minRole": "Employee",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-102",
+  "company": "*",
+  "title": "CRM - How do I raise support for CRM issues?",
+  "text": "How do I raise support for CRM issues? Helpdesk > CRM > Raise Ticket.",
+  "minRole": "Employee",
+  "module": "CRM"
+ },
+ {
+  "id": "faq-103",
+  "company": "*",
+  "title": "Claims Management - Where can I add Reimbursement types?",
+  "text": "Where can I add Reimbursement types? As a Super Admin login, Go to Claims Module > Admin> Select Reimbursement Type> Add Reimbursements",
+  "minRole": "SuperAdmin",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-104",
+  "company": "*",
+  "title": "Claims Management - Can I define multi-level approvals for claims?",
+  "text": "Can I define multi-level approvals for claims? Yes, First level approval is Sales Manager and Second level approval is Finance Manager.",
+  "minRole": "SuperAdmin",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-105",
+  "company": "*",
+  "title": "Claims Management - How do I monitor all claims?",
+  "text": "How do I monitor all claims? As a Super Admin login, Go to Claims Module > Finance Manager > Claims Approvals > Select City-Branch, Manager, Select Employee, From Date and To Date > Search.",
+  "minRole": "SuperAdmin",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-106",
+  "company": "*",
+  "title": "Claims Management - Can I enable or disable specific claims?",
+  "text": "Can I enable or disable specific claims? As a Super Admin login, Go to Claims Module > Admin > Reimbursement Types > Active and Inactive specific claims.",
+  "minRole": "SuperAdmin",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-107",
+  "company": "*",
+  "title": "Claims Management - Where can I see all Reimbursement types?",
+  "text": "Where can I see all Reimbursement types? As a Super Admin login, Go to Claims Module > Admin> Select Reimbursement Type> View all Reimbursement types.",
+  "minRole": "SuperAdmin",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-108",
+  "company": "*",
+  "title": "Claims Management - How do I review and validate submitted claims?",
+  "text": "How do I review and validate submitted claims? As a Finance Manager login, Go to Claims Module > Fiance Manager > Claims Approval > Verified tab > Claim view > Review and validate the claim.",
+  "minRole": "Admin",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-109",
+  "company": "*",
+  "title": "Claims Management - Can I return claims for correction?",
+  "text": "Can I return claims for correction? Yes, use the 'Send Back' option with remarks.",
+  "minRole": "Admin",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-110",
+  "company": "*",
+  "title": "Claims Management - Where can I check travel approvals?",
+  "text": "Where can I check travel approvals? As a Finance Manager login, Go to Claims Module > Fiance Manager > Team Travel Approvals.> Select Location, Manager and Date range",
+  "minRole": "Admin",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-111",
+  "company": "*",
+  "title": "Claims Management - How do I track reimbursed vs. pending claims?",
+  "text": "How do I track reimbursed vs. pending claims? As a Finance Manager login, Go to Claims Module > Fiance Manager > Claims Approval > Based on status tabs can track the claims.",
+  "minRole": "Admin",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-112",
+  "company": "*",
+  "title": "Claims Management - How can I manage claims documentation?",
+  "text": "How can I manage claims documentation? Each claim has an attachment section for bills; validate before processing.",
+  "minRole": "Admin",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-113",
+  "company": "*",
+  "title": "Claims Management - How do I settle claims post approval?",
+  "text": "How do I settle claims post approval? Finance or Payroll Integration > Mark as Paid or Send to Payroll.",
+  "minRole": "Admin",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-114",
+  "company": "*",
+  "title": "Claims Management - Where can I check employees Travel Summary?",
+  "text": "Where can I check employees Travel Summary? As a Finance Manager login, Go to Claims Module > Fiance Manager > Team Travel Approvals.> Select Travel Summary tab",
+  "minRole": "Admin",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-115",
+  "company": "*",
+  "title": "Claims Management - How do I approve team member claims?",
+  "text": "How do I approve team member claims? As a Manager login, Go to Claims Module > Manager > Claims Approval > Pending tab > Claim view > Review the claim and Verify.",
+  "minRole": "Manager",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-116",
+  "company": "*",
+  "title": "Claims Management - Where do I view rejected claims?",
+  "text": "Where do I view rejected claims? As a Manager login, Go to Claims Module > Manager > Claims Approval > Rejected tab",
+  "minRole": "Manager",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-117",
+  "company": "*",
+  "title": "Claims Management - How do I track claim patterns of my team?",
+  "text": "How do I track claim patterns of my team? As a Manager login, Go to Claims Module > Manager > Claims Reports > Select required fields > Search.",
+  "minRole": "Manager",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-118",
+  "company": "*",
+  "title": "Claims Management - Where can I check the Claims scorecard?",
+  "text": "Where can I check the Claims scorecard? As a Manager login, Go to Claims Module > Manager > Dashboard> View Claims Scorecard",
+  "minRole": "Manager",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-119",
+  "company": "*",
+  "title": "Claims Management - Where do I view pending claims for action?",
+  "text": "Where do I view pending claims for action? As a Manager login, Go to Claims Module > Manager > Claims Approval > Pending tab.",
+  "minRole": "Manager",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-120",
+  "company": "*",
+  "title": "Claims Management - How do I review and validate submitted claims?",
+  "text": "How do I review and validate submitted claims? Go to Claims Module >Fiance Manager > Claims Approval > Verified tab > Claim view > Review and validate the claim.",
+  "minRole": "Manager",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-121",
+  "company": "*",
+  "title": "Claims Management - Where can I check travel approvals?",
+  "text": "Where can I check travel approvals? Go to Claims Module >Fiance Manager > Team Travel Approvals.> Select Location, Manager and Date range",
+  "minRole": "Manager",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-122",
+  "company": "*",
+  "title": "Claims Management - How do I submit a claim?",
+  "text": "How do I submit a claim? As an Employee login, Go to Claims Module > Claims Request > Add New > Fill required fields > Submit.",
+  "minRole": "Employee",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-123",
+  "company": "*",
+  "title": "Claims Management - Can I view my claim history and status?",
+  "text": "Can I view my claim history and status? As an Employee login, Go to Claims Module > Claims Request > Select status tab.",
+  "minRole": "Employee",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-124",
+  "company": "*",
+  "title": "Claims Management - What documents are needed for a claim?",
+  "text": "What documents are needed for a claim? Bill Images",
+  "minRole": "Employee",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-125",
+  "company": "*",
+  "title": "Claims Management - Where can I see my rejected claims list?",
+  "text": "Where can I see my rejected claims list? As an Employee login, Go to Claims Module > Claims Request> View Rejected tab.",
+  "minRole": "Employee",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-126",
+  "company": "*",
+  "title": "Claims Management - When will I be reimbursed?",
+  "text": "When will I be reimbursed? After final approval, claims are sent for reimbursement via Payroll.",
+  "minRole": "Employee",
+  "module": "Claims Management"
+ },
+ {
+  "id": "faq-127",
+  "company": "*",
+  "title": "Exit Management - How do I define the exit process and checklist?",
+  "text": "How do I define the exit process and checklist? As a Super Admin, Go to Exit Management> Separation Pending Checklist.",
+  "minRole": "SuperAdmin",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-128",
+  "company": "*",
+  "title": "Exit Management - Can I automate clearance from different departments?",
+  "text": "Can I automate clearance from different departments? Yes, configure department-wise checklists and auto-notifications.",
+  "minRole": "SuperAdmin",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-129",
+  "company": "*",
+  "title": "Exit Management - How do I track all resignations and exits?",
+  "text": "How do I track all resignations and exits? As a Super Admin, Go to Exit Management> Separation Report> Select Location, Manager and Month.",
+  "minRole": "SuperAdmin",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-130",
+  "company": "*",
+  "title": "Exit Management - How do I control access after exit submission?",
+  "text": "How do I control access after exit submission? Set Role-based Access End Date in Exit Settings.",
+  "minRole": "SuperAdmin",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-131",
+  "company": "*",
+  "title": "Exit Management - How do I analyze exit trends and reasons?",
+  "text": "How do I analyze exit trends and reasons? As a Super Admin, Go to Exit Management> View in Termination/Separation Reports.",
+  "minRole": "SuperAdmin",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-132",
+  "company": "*",
+  "title": "Exit Management - How do I initiate an exit process for an employee?",
+  "text": "How do I initiate an exit process for an employee? As an admin login, Go to Exit Management > Termination > Select Employee > Fill Reason, Last Working Day.",
+  "minRole": "Admin",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-133",
+  "company": "*",
+  "title": "Exit Management - Can I send automated alerts to departments?",
+  "text": "Can I send automated alerts to departments? Yes, the system triggers emails as per workflow.",
+  "minRole": "Admin",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-134",
+  "company": "*",
+  "title": "Exit Management - Where can I add the Termination Category?",
+  "text": "Where can I add the Termination Category? As an Admin login, Go to Exit Management > Select Termination Category> Add Categories.",
+  "minRole": "Admin",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-135",
+  "company": "*",
+  "title": "Exit Management - Where can I add the Reason for Separation?",
+  "text": "Where can I add the Reason for Separation? As an Admin login, Go to Exit Management > Select Reason for Separation> Add Reasons.",
+  "minRole": "Admin",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-136",
+  "company": "*",
+  "title": "Exit Management - Can I edit the Termination Category?",
+  "text": "Can I edit the Termination Category? As an admin login, Go to Exit Management > Select Termination Category> Edit Termination Category.",
+  "minRole": "Admin",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-137",
+  "company": "*",
+  "title": "Exit Management - Will I be notified when a team member resigns?",
+  "text": "Will I be notified when a team member resigns? Yes, email and Separation Pending Approvals alerts are triggered.",
+  "minRole": "Manager",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-138",
+  "company": "*",
+  "title": "Exit Management - What is my role in the exit process?",
+  "text": "What is my role in the exit process? Approve resignation, complete handover verification, and submit feedback.",
+  "minRole": "Manager",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-139",
+  "company": "*",
+  "title": "Exit Management - How do I approve or reject resignations?",
+  "text": "How do I approve or reject resignations? As an HR Manager login, Go to Exit Management> Separation Pending Approvals> Approve/Reject.",
+  "minRole": "Manager",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-140",
+  "company": "*",
+  "title": "Exit Management - Can I request a knowledge transfer or shadow period?",
+  "text": "Can I request a knowledge transfer or shadow period? Yes, mention in your feedback or request during handover.",
+  "minRole": "Manager",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-141",
+  "company": "*",
+  "title": "Exit Management - Who Can View/Access the Complete Termination/Separation Process ?",
+  "text": "Who Can View/Access the Complete Termination/Separation Process ? Super Admin and HR Manager can access the Exit process.",
+  "minRole": "Manager",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-142",
+  "company": "*",
+  "title": "Exit Management - How do I submit my resignation?",
+  "text": "How do I submit my resignation? As an Employee login, Go to Exit Management> Separation> Add Reason and Last Day.",
+  "minRole": "Employee",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-143",
+  "company": "*",
+  "title": "Exit Management - Can I track my exit clearance progress?",
+  "text": "Can I track my exit clearance progress? As an Employee login, Go to Exit Management> Separation.",
+  "minRole": "Employee",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-144",
+  "company": "*",
+  "title": "Exit Management - Will I get a confirmation on my resignation?",
+  "text": "Will I get a confirmation on my resignation? Yes, after HR Manager approval.",
+  "minRole": "Employee",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-145",
+  "company": "*",
+  "title": "Exit Management - Where can I download my relieving letter or experience certificate?",
+  "text": "Where can I download my relieving letter or experience certificate? Exit > Documents > Download after clearance.",
+  "minRole": "Employee",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-146",
+  "company": "*",
+  "title": "Exit Management - Can I request for the Request Exit date?",
+  "text": "Can I request for the Request Exit date? Yes, As an Employee login, Go to Exit Management> Separation> Select Requesting Exit Date.",
+  "minRole": "Employee",
+  "module": "Exit Management"
+ },
+ {
+  "id": "faq-147",
+  "company": "*",
+  "title": "Exit Management - Can I cancel my resignation?",
+  "text": "Can I cancel my resignation? Yes, Go to Exit Management> Separation> Click on Cancel icon.",
+  "minRole": "Employee",
+  "module": "Exit Management"
+ }
+]

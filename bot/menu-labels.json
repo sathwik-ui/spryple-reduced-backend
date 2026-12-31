@@ -1,0 +1,1295 @@
+{
+ "note": "Real menu labels exported from the QA screensmaster table: route -> label, module, lowest role that has it in its menu. App configuration only.",
+ "screens": {
+  "ems/employeedashboard": {
+   "name": "Employee Dashboard",
+   "module": "Employee Management",
+   "role": "Employee"
+  },
+  "ems/employee-profile": {
+   "name": "My Profile",
+   "module": "Employee Management",
+   "role": "Employee"
+  },
+  "ems/employee-checklist": {
+   "name": "Onboarding Checklist",
+   "module": "Employee Management",
+   "role": "Employee"
+  },
+  "ems/resignation": {
+   "name": "Separation",
+   "module": "Exit Management",
+   "role": "Employee"
+  },
+  "admin/companyinformation": {
+   "name": "Company Information",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "admin/department": {
+   "name": "Department",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "admin/designation": {
+   "name": "Designation",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "admin/worklocation": {
+   "name": "Work Location",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "admin/companylogo": {
+   "name": "Company Logo",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "admin/shift": {
+   "name": "Shift",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "admin/holidays": {
+   "name": "Holidays",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "admin/settings-checklist": {
+   "name": "Checklist",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "admin/induction": {
+   "name": "Induction",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "admin/configure-documents": {
+   "name": "Document",
+   "module": "Employee Self Service",
+   "role": "Admin"
+  },
+  "admin/announcement": {
+   "name": "Announcements",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "admin/ems-messagemaster": {
+   "name": "Messages Master",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "admin/users-login": {
+   "name": "Users Login",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "admin/rolespermissions": {
+   "name": "Roles & Permissions",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "admin/settings-onboarding": {
+   "name": "Onboarding settings",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "admin/settings-offboarding": {
+   "name": "Offboarding settings",
+   "module": "Exit Management",
+   "role": "Admin"
+  },
+  "admin/termination-category": {
+   "name": "Termination Category",
+   "module": "Exit Management",
+   "role": "Admin"
+  },
+  "admin/reason": {
+   "name": "Reason for Separation",
+   "module": "Exit Management",
+   "role": "Admin"
+  },
+  "ems/employeedirectory": {
+   "name": "Employee Directory",
+   "module": "Employee Management",
+   "role": "Manager"
+  },
+  "ems/emloyee-report": {
+   "name": "Employee Reports",
+   "module": "Employee Management",
+   "role": "Manager"
+  },
+  "ems/new-hired-list": {
+   "name": "New Hires",
+   "module": "Employee Management",
+   "role": "Manager"
+  },
+  "ems/hr-document-approval": {
+   "name": "Document Approvals",
+   "module": "Employee Management",
+   "role": "Manager"
+  },
+  "ems/induction-program": {
+   "name": "Induction Program",
+   "module": "Employee Management",
+   "role": "Manager"
+  },
+  "ems/hr-onboarding": {
+   "name": "Onboarding Pending Checklist",
+   "module": "Employee Management",
+   "role": "Manager"
+  },
+  "ems/terminate": {
+   "name": "Termination",
+   "module": "Exit Management",
+   "role": "Manager"
+  },
+  "ems/hr-resignation": {
+   "name": "Separation Pending Checklist",
+   "module": "Exit Management",
+   "role": "Manager"
+  },
+  "ems/hr-pending-approval": {
+   "name": "Separation Pending Approvals",
+   "module": "Exit Management",
+   "role": "Manager"
+  },
+  "ems/termination-pendinging-checklist": {
+   "name": "Termination Pending Checklist",
+   "module": "Exit Management",
+   "role": "Manager"
+  },
+  "leavemanagement/userdashboard": {
+   "name": "Employee Dashboard",
+   "module": "Leave Management",
+   "role": "Employee"
+  },
+  "leavemanagement/leaverequest": {
+   "name": "Leave Request",
+   "module": "Leave Management",
+   "role": "Employee"
+  },
+  "leavemanagement/userleavehistory": {
+   "name": "Leave History",
+   "module": "Leave Management",
+   "role": "Employee"
+  },
+  "leavemanagement/userleavebalance": {
+   "name": "Leave Balance",
+   "module": "Leave Management",
+   "role": "Employee"
+  },
+  "leavemanagement/usercompoff": {
+   "name": "Comp Off",
+   "module": "Leave Management",
+   "role": "Employee"
+  },
+  "admin/leavepolicies": {
+   "name": "Leave Policies",
+   "module": "Leave Management",
+   "role": "Admin"
+  },
+  "admin/lm-messagemaster": {
+   "name": "Messages Master",
+   "module": "Leave Management",
+   "role": "Admin"
+  },
+  "leavemanagement/managerdashboard": {
+   "name": "Dashboard",
+   "module": "Leave Management",
+   "role": "Manager"
+  },
+  "leavemanagement/leavehistory": {
+   "name": "Leave History",
+   "module": "Leave Management",
+   "role": "Manager"
+  },
+  "leavemanagement/compoffhistory": {
+   "name": "Comp off History",
+   "module": "Leave Management",
+   "role": "Manager"
+  },
+  "leavemanagement/detailedreport": {
+   "name": "Detailed Report",
+   "module": "Leave Management",
+   "role": "Manager"
+  },
+  "leavemanagement/summaryreport": {
+   "name": "Summary Report",
+   "module": "Leave Management",
+   "role": "Manager"
+  },
+  "leavemanagement/payrollreport": {
+   "name": "Payroll Report",
+   "module": "Leave Management",
+   "role": "Manager"
+  },
+  "attendance/employeedashboard": {
+   "name": "Employee Dashboard",
+   "module": "Attendance Management",
+   "role": "Employee"
+  },
+  "attendance/request": {
+   "name": "Attendance Request",
+   "module": "Attendance Management",
+   "role": "Employee"
+  },
+  "attendance/monthlydetailreport": {
+   "name": "Monthly Detail Report",
+   "module": "Attendance Management",
+   "role": "Employee"
+  },
+  "attendance/managerdashboard": {
+   "name": "Dashboard",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/requestofemployee": {
+   "name": "Request on Behalf of Employee",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/approvallist": {
+   "name": "Pending Approvals",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/uploadexcel": {
+   "name": "Excel Upload",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/summaryreport": {
+   "name": "Summary Report",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/detailreport": {
+   "name": "Detailed Report",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/shiftconfigure": {
+   "name": "Configure Shift",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/lateattendancereport": {
+   "name": "Late Attendance Report",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/approvedhistory": {
+   "name": "Approval History",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "admin/mappingids": {
+   "name": "Mapping IDs",
+   "module": "Attendance Management",
+   "role": "Admin"
+  },
+  "admin/messagemaster": {
+   "name": "Messages Master",
+   "module": "Attendance Management",
+   "role": "Admin"
+  },
+  "admin/induction-conductedby": {
+   "name": "Induction Conducted By",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "payroll/financedashboard": {
+   "name": "Dashboard",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "payroll/esi": {
+   "name": "ESI",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "payroll/epf": {
+   "name": "EPF",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "payroll/paygroup": {
+   "name": "Pay Group",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "payroll/assignpaygroup": {
+   "name": "Assign Pay Group",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "payroll/payschedule": {
+   "name": "Pay Schedule",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "payroll/professionaltax": {
+   "name": "Professional Tax",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "admin/payroll_messages": {
+   "name": "Messages Master",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "payroll/monthlypayroll": {
+   "name": "Monthly Payroll",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "payroll/investmentproof": {
+   "name": "Approve Investments",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "payroll/employeedashboard": {
+   "name": "Employee Dashboard",
+   "module": "Payroll Management",
+   "role": "Employee"
+  },
+  "payroll/salarymaster": {
+   "name": "CTC History",
+   "module": "Payroll Management",
+   "role": "Employee"
+  },
+  "payroll/payslips": {
+   "name": "Pay Slips",
+   "module": "Payroll Management",
+   "role": "Employee"
+  },
+  "payroll/employeeitdeclaration": {
+   "name": "IT Declaration",
+   "module": "Payroll Management",
+   "role": "Employee"
+  },
+  "payroll/employeeform16": {
+   "name": "Form 16",
+   "module": "Payroll Management",
+   "role": "Employee"
+  },
+  "admin/subscription": {
+   "name": "Subscription",
+   "module": "Subscription",
+   "role": "SuperAdmin"
+  },
+  "main/client-superadmin-dashboard": {
+   "name": "Employee Dashboard",
+   "module": "Subscription",
+   "role": "SuperAdmin"
+  },
+  "admin/invoicehistory": {
+   "name": "Invoice History",
+   "module": "Subscription",
+   "role": "SuperAdmin"
+  },
+  "payroll/epfreport": {
+   "name": "EPF Report",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "payroll/esireport": {
+   "name": "ESI Report",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "payroll/professionataxreport": {
+   "name": "Professional Tax Report",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "ems/employee-excel-upload": {
+   "name": "Excel Upload",
+   "module": "Employee Management",
+   "role": "Manager"
+  },
+  "admin/admin-shift": {
+   "name": "Shift Configuration",
+   "module": "Attendance Management",
+   "role": "Admin"
+  },
+  "attendance/shiftswisereport": {
+   "name": "Shifts Wise Report",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/shift-change-request": {
+   "name": "Shift Change Request",
+   "module": "Attendance Management",
+   "role": "Employee"
+  },
+  "attendance/shift-change-approve": {
+   "name": "Approve Shift Change Request",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "leavemanagement/leaverequestbehalf": {
+   "name": "Request on Behalf of Employee",
+   "module": "Leave Management",
+   "role": "Manager"
+  },
+  "leavemanagement/leave-policies-view": {
+   "name": "Company Leave Policies",
+   "module": "Leave Management",
+   "role": "Employee"
+  },
+  "admin/exitmessage": {
+   "name": "Messages Master",
+   "module": "Exit Management",
+   "role": "Admin"
+  },
+  "admin/ems-policies": {
+   "name": "HR Policies",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "payroll/adminpayrollreport": {
+   "name": "Employee Payments Report",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "payroll/reassignpaygroup": {
+   "name": "Reassign Pay Group",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "payroll/leavebalancereport": {
+   "name": "Leave Balance Report",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "attendance/adminmonthlydetailreport": {
+   "name": "Monthly Attendance Report",
+   "module": "Attendance Management",
+   "role": "Admin"
+  },
+  "attendance/adminshiftswisereport": {
+   "name": "Monthly Shifts Report",
+   "module": "Attendance Management",
+   "role": "Admin"
+  },
+  "payroll/other-deductions": {
+   "name": "Other Deductions",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "payroll/paygroup-mapping": {
+   "name": "Manage Other Deductions",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "admin/adminweekoffconfiguration": {
+   "name": "Weekoff Configuration",
+   "module": "Attendance Management",
+   "role": "Admin"
+  },
+  "attendance/weekoffconfiguration": {
+   "name": "Weekoff Configuration",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "payroll/advancesalaryrequest": {
+   "name": "Request Advance Salary",
+   "module": "Payroll Management",
+   "role": "Employee"
+  },
+  "payroll/advancesalaryapproval": {
+   "name": "Approve Advance Salary",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "payroll/componentwisepayrollreport": {
+   "name": "Detailed Payroll Report",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "crm/crmuserdashboard": {
+   "name": "Employee Dashboard",
+   "module": "Sales Pro Management",
+   "role": "Employee"
+  },
+  "crm/emp/crmclientlist": {
+   "name": "Client List",
+   "module": "Sales Pro Management",
+   "role": "Employee"
+  },
+  "crm/crmlivetracking": {
+   "name": "GPS Monitoring",
+   "module": "Sales Pro Management",
+   "role": "Manager"
+  },
+  "crm/crmdemostatus": {
+   "name": "Demo Status",
+   "module": "Sales Pro Management",
+   "role": "Admin"
+  },
+  "crm/crmmastersforstatus": {
+   "name": "Status Master",
+   "module": "Sales Pro Management",
+   "role": "Admin"
+  },
+  "crm/mgr/crmclientlist": {
+   "name": "Clients",
+   "module": "Sales Pro Management",
+   "role": "Manager"
+  },
+  "claims/claimsreimbursementtypes": {
+   "name": "Reimbursement Types",
+   "module": "Claims Management",
+   "role": "Admin"
+  },
+  "claims/manager/claimsapprovals": {
+   "name": "Claims Approval",
+   "module": "Claims Management",
+   "role": "Manager"
+  },
+  "crm/crmclientreport": {
+   "name": "Clients Report",
+   "module": "Sales Pro Management",
+   "role": "Manager"
+  },
+  "payroll/bankdetailsmaster": {
+   "name": "Bank Master",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "payroll/bankwisesalarysummary": {
+   "name": "Bank wise Salary Summary",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "attendance/shiftrotationmaster": {
+   "name": "Shift Rotation Sequences",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/assignshiftrotation": {
+   "name": "Assign Rotation Shift",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/permissionsrequest": {
+   "name": "Request Permission",
+   "module": "Attendance Management",
+   "role": "Employee"
+  },
+  "attendance/permissionsapprove": {
+   "name": "Approve Permission",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/permissionhistory": {
+   "name": "Permissions History",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/employeeattendanceregularization": {
+   "name": "Attendance Regularization",
+   "module": "Attendance Management",
+   "role": "Employee"
+  },
+  "attendance/managerattendanceregularization": {
+   "name": "Attendance Regularization",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/hrattendanceregularization": {
+   "name": "Attendance Regularization",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/regularizationapproval": {
+   "name": "Regularization Approval",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/reassignshiftrotation": {
+   "name": "Reassign Rotation shift",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "crm/crmsummarytrackingreport": {
+   "name": "Employee Activity Report",
+   "module": "Sales Pro Management",
+   "role": "Manager"
+  },
+  "crm/crmdeviceapprovals": {
+   "name": "Device Approvals",
+   "module": "Sales Pro Management",
+   "role": "Manager"
+  },
+  "crm/crmdetailedtrackingreport": {
+   "name": "Employee Tracking Log Report",
+   "module": "Sales Pro Management",
+   "role": "Manager"
+  },
+  "payroll/employeepaygroups": {
+   "name": "Employee Paygroup List",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "attendance/admin-monthly-attendance-summary": {
+   "name": "Attendance Summary",
+   "module": "Attendance Management",
+   "role": "SuperAdmin"
+  },
+  "claims/claimsemployeewisedetailedreport": {
+   "name": "Claims Report",
+   "module": "Claims Management",
+   "role": "Manager"
+  },
+  "attendance/reportusersconfiguration": {
+   "name": "Configure Reports User",
+   "module": "Reports",
+   "role": "Manager"
+  },
+  "attendance/commonreports": {
+   "name": "View Reports",
+   "module": "Reports",
+   "role": "Manager"
+  },
+  "crm/crmclientassociateconfigures": {
+   "name": "Client Associate Types",
+   "module": "Sales Pro Management",
+   "role": "Admin"
+  },
+  "crm/crmclientassociatereport": {
+   "name": "Client Associate Report",
+   "module": "Sales Pro Management",
+   "role": "Manager"
+  },
+  "payroll/variabledaconfiguration": {
+   "name": "Variable DA Configuration",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "payroll/incometaxexemption": {
+   "name": "Income Tax Exemption",
+   "module": "Payroll Management",
+   "role": "Employee"
+  },
+  "payroll/itexcemptionapprovals": {
+   "name": "IT Excemption Approvals",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "payroll/payrollpolicies": {
+   "name": "Payroll Policies",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "claims/userclaimrequest": {
+   "name": "Claim Request",
+   "module": "Claims Management",
+   "role": "Employee"
+  },
+  "leavemanagement/compoff-onbehalf": {
+   "name": "Comp Off Request on Behalf of Employee",
+   "module": "Leave Management",
+   "role": "Manager"
+  },
+  "attendance/employeesummaryreport": {
+   "name": "Attendance Summary Report",
+   "module": "Attendance Management",
+   "role": "Employee"
+  },
+  "attendance/employeelateattendancereport": {
+   "name": "Late Attendance Report",
+   "module": "Attendance Management",
+   "role": "Employee"
+  },
+  "attendance/currentdaydetailreport": {
+   "name": "Current Day Attendance Report",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "payroll/advancesalaryreport": {
+   "name": "Advance Salary Report",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "attendance/otreport": {
+   "name": "Overtime Report",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "leavemanagement/monthlyleavesreport": {
+   "name": "Monthly Leaves Report",
+   "module": "Leave Management",
+   "role": "Manager"
+  },
+  "attendance/checkinoutsummaryreport": {
+   "name": "Punch Summary Report",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/admincheckinoutsummaryreport": {
+   "name": "Punch Summary Report",
+   "module": "Attendance Management",
+   "role": "SuperAdmin"
+  },
+  "admin/adminpasswordreset": {
+   "name": "Employee Password Reset",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "attendance/employeemissedpunchoutreport": {
+   "name": "Missed Punch Report",
+   "module": "Attendance Management",
+   "role": "Employee"
+  },
+  "attendance/managermissedpunchoutreport": {
+   "name": "Missed Punch Report",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/missedpunchoutreport": {
+   "name": "Missed Punch Report",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "admin/adminmapping": {
+   "name": "Department Designation Mapping",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "attendance/currentdayattendancereport": {
+   "name": "Current Day Attendance Report",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "payroll/payabledaysreport": {
+   "name": "Payable Days Report",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "payroll/tdsdistribution": {
+   "name": "TDS Distribution",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "payroll/variablepayschedule": {
+   "name": "Variable Pay Schedule",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "payroll/variablepaydistribute": {
+   "name": "Variable Pay Distribution",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "payroll/overtimeconfigure": {
+   "name": "OT Slab",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "payroll/arrearsdistribution": {
+   "name": "Arrear Distribution",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "leavemanagement/optional-holiday-request": {
+   "name": "Optional Holiday Request",
+   "module": "Leave Management",
+   "role": "Employee"
+  },
+  "leavemanagement/optional-holiday-approval": {
+   "name": "Optional Holiday Approval",
+   "module": "Leave Management",
+   "role": "Manager"
+  },
+  "leavemanagement/optional-holiday-behalf": {
+   "name": "Optional Holiday on Behalf of Employee",
+   "module": "Leave Management",
+   "role": "Manager"
+  },
+  "crm/employee/crmtravelapprovals": {
+   "name": "Travel Approvals",
+   "module": "Sales Pro Management",
+   "role": "Employee"
+  },
+  "crm/manager/crmtravelapprovals": {
+   "name": "Team Travel Approvals",
+   "module": "Sales Pro Management",
+   "role": "Manager"
+  },
+  "claims/finance/claimsapprovals": {
+   "name": "Claims Approval",
+   "module": "Claims Management",
+   "role": "Manager"
+  },
+  "claims/finance/crmtravelapprovals": {
+   "name": "Team Travel Approvals",
+   "module": "Claims Management",
+   "role": "Manager"
+  },
+  "claims/employee/claimsdashboard": {
+   "name": "Employee Dashboard",
+   "module": "Claims Management",
+   "role": "Employee"
+  },
+  "claims/manager/claimsdashboard": {
+   "name": "Dashboard",
+   "module": "Claims Management",
+   "role": "Manager"
+  },
+  "claims/finance/claimsdashboard": {
+   "name": "Dashboard",
+   "module": "Claims Management",
+   "role": "Manager"
+  },
+  "crm/manager/assignments": {
+   "name": "Assignments",
+   "module": "Sales Pro Management",
+   "role": "Manager"
+  },
+  "admin/extradays-slab": {
+   "name": "Extra days Slab Configuration",
+   "module": "Attendance Management",
+   "role": "Admin"
+  },
+  "attendance/extradaysreport-employee": {
+   "name": "Extra days and Penalties Report",
+   "module": "Attendance Management",
+   "role": "Employee"
+  },
+  "attendance/extradaysreport-manager": {
+   "name": "Extra days and Penalties Report",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/extradaysreport-hrmanager": {
+   "name": "Extra days and Penalties Report",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/adminlateattendancereport": {
+   "name": "Late Attendance Report",
+   "module": "Attendance Management",
+   "role": "Admin"
+  },
+  "ems/termination-report": {
+   "name": "Termination Report",
+   "module": "Exit Management",
+   "role": "Manager"
+  },
+  "ems/separation-report": {
+   "name": "Separation Report",
+   "module": "Exit Management",
+   "role": "Manager"
+  },
+  "timesheet/employee-dashboard": {
+   "name": "Employee Dashboard",
+   "module": "Timesheet Management",
+   "role": "Employee"
+  },
+  "timesheet/client-master": {
+   "name": "Client",
+   "module": "Timesheet Management",
+   "role": "Admin"
+  },
+  "timesheet/project-master": {
+   "name": "Project",
+   "module": "Timesheet Management",
+   "role": "Admin"
+  },
+  "timesheet/project-team": {
+   "name": "Assign Team",
+   "module": "Timesheet Management",
+   "role": "Admin"
+  },
+  "timesheet/task-master": {
+   "name": "Task",
+   "module": "Timesheet Management",
+   "role": "Admin"
+  },
+  "timesheet/manager-dashboard": {
+   "name": "Dashboard",
+   "module": "Timesheet Management",
+   "role": "Manager"
+  },
+  "timesheet/task-assign": {
+   "name": "Assign Task",
+   "module": "Timesheet Management",
+   "role": "Manager"
+  },
+  "timesheet/timesheet-entry": {
+   "name": "Submit Timesheet",
+   "module": "Timesheet Management",
+   "role": "Employee"
+  },
+  "timesheet/summaryreport-employee": {
+   "name": "Summary Report",
+   "module": "Timesheet Management",
+   "role": "Employee"
+  },
+  "timesheet/project-roles": {
+   "name": "Project Roles",
+   "module": "Timesheet Management",
+   "role": "Admin"
+  },
+  "timesheet/timesheet-approvals": {
+   "name": "Pending Approvals",
+   "module": "Timesheet Management",
+   "role": "Manager"
+  },
+  "timesheet/summaryreport-manager": {
+   "name": "Summary Report",
+   "module": "Timesheet Management",
+   "role": "Manager"
+  },
+  "timesheet/summaryreport-superadmin": {
+   "name": "Summary Report",
+   "module": "Timesheet Management",
+   "role": "SuperAdmin"
+  },
+  "timesheet/variance-report": {
+   "name": "Effort Variance Report",
+   "module": "Timesheet Management",
+   "role": "SuperAdmin"
+  },
+  "admin/orgleavepolicies": {
+   "name": "Organization Leave Policies",
+   "module": "Leave Management",
+   "role": "Admin"
+  },
+  "admin/dlpmapping": {
+   "name": "Designation - Leave Policy Mapping",
+   "module": "Leave Management",
+   "role": "Admin"
+  },
+  "timesheet/admin-dashboard": {
+   "name": "Dashboard",
+   "module": "Timesheet Management",
+   "role": "SuperAdmin"
+  },
+  "payroll/healthinsurance": {
+   "name": "Health Insurance",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "learning/lmsmanagerdashboard": {
+   "name": "Dashboard",
+   "module": "Learning Management",
+   "role": "Employee"
+  },
+  "learning/lmsinstructordashboard": {
+   "name": "Dashboard",
+   "module": "Learning Management",
+   "role": "Employee"
+  },
+  "learning/lmshrmanagerdashboard": {
+   "name": "Dashboard",
+   "module": "Learning Management",
+   "role": "Manager"
+  },
+  "learning/lmsadmindashboard": {
+   "name": "Dashboard",
+   "module": "Learning Management",
+   "role": "Admin"
+  },
+  "learning/lmscourselist": {
+   "name": "Course Library",
+   "module": "Learning Management",
+   "role": "Employee"
+  },
+  "learning/lmsempdashboard": {
+   "name": "Employee Dashboard",
+   "module": "Learning Management",
+   "role": "Employee"
+  },
+  "learning/lmsconfigurations": {
+   "name": "Configurations",
+   "module": "Learning Management",
+   "role": "Admin"
+  },
+  "learning/lmsachivements": {
+   "name": "Achievements Center",
+   "module": "Learning Management",
+   "role": "Employee"
+  },
+  "learning/lmsaddcourse": {
+   "name": "Course Builder",
+   "module": "Learning Management",
+   "role": "Employee"
+  },
+  "learning/lmsmanagerreports": {
+   "name": "Reports",
+   "module": "Learning Management",
+   "role": "Manager"
+  },
+  "learning/lmshrmanagerreports": {
+   "name": "Reports",
+   "module": "Learning Management",
+   "role": "Manager"
+  },
+  "learning/lmsinstructorreports": {
+   "name": "Reports",
+   "module": "Learning Management",
+   "role": "Employee"
+  },
+  "leavemanagement/leavehistory-superadmin": {
+   "name": "Leave History",
+   "module": "Leave Management",
+   "role": "SuperAdmin"
+  },
+  "crm/crmreferences": {
+   "name": "Lead References",
+   "module": "Sales Pro Management",
+   "role": "Admin"
+  },
+  "crm/crmuploaddata": {
+   "name": "Clients data upload",
+   "module": "Sales Pro Management",
+   "role": "Admin"
+  },
+  "attendance/dailypunchreport": {
+   "name": "Daily Punch Report",
+   "module": "Attendance Management",
+   "role": "Manager"
+  },
+  "attendance/empdailypunchreport": {
+   "name": "Daily Punch Report",
+   "module": "Attendance Management",
+   "role": "Employee"
+  },
+  "payroll/reimbursements": {
+   "name": "Deductions & Reimbursements",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "payroll/deductions": {
+   "name": "Deductions & Reimbursements",
+   "module": "Payroll Management",
+   "role": "Employee"
+  },
+  "payroll/dedandreimbursements": {
+   "name": "Deductions & Reimbursements",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "payroll/costcenter": {
+   "name": "Cost Center",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "payroll/allowances": {
+   "name": "Allowances",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "crm/employee/bulkassignments": {
+   "name": "Client Assignments",
+   "module": "Sales Pro Management",
+   "role": "Employee"
+  },
+  "crm/manager/bulkassignments": {
+   "name": "Client Assignments",
+   "module": "Sales Pro Management",
+   "role": "Manager"
+  },
+  "admin/section": {
+   "name": "Section",
+   "module": "Employee Management",
+   "role": "Admin"
+  },
+  "ems/rehires": {
+   "name": "Rehires",
+   "module": "Employee Management",
+   "role": "Manager"
+  },
+  "payroll/adminadvancesalaryapproval": {
+   "name": "Advance Salary Approvals",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "payroll/agsapprovals": {
+   "name": "Annual Gross Salary Approvals",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "payroll/bulkupload": {
+   "name": "Bulk Upload",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "crm/crmemployeetravelpriceforkms": {
+   "name": "Employee Distance Pricing",
+   "module": "Sales Pro Management",
+   "role": "Admin"
+  },
+  "payroll/configuretaxregime": {
+   "name": "Select Tax Regime",
+   "module": "Payroll TDS",
+   "role": "Employee"
+  },
+  "payroll/taxexemptiondeclarations": {
+   "name": "TDS Declarations",
+   "module": "Payroll TDS",
+   "role": "Employee"
+  },
+  "payroll/taxexemptionapprovals": {
+   "name": "TDS Approvals",
+   "module": "Payroll TDS",
+   "role": "Manager"
+  },
+  "payroll/taxexemptiondeclarationdates": {
+   "name": "TDS Declaration Dates",
+   "module": "Payroll TDS",
+   "role": "Manager"
+  },
+  "payroll/tdsdepositdetails": {
+   "name": "TDS Deposit Details",
+   "module": "Payroll TDS",
+   "role": "Manager"
+  },
+  "payroll/tdsdetails": {
+   "name": "TDS Details",
+   "module": "Payroll TDS",
+   "role": "Employee"
+  },
+  "payroll/tdsdeductionexemptionapprovals": {
+   "name": "TDS Deduction Exemption Approvals",
+   "module": "Payroll TDS",
+   "role": "Manager"
+  },
+  "payroll/addemployeeexemptionsubmission": {
+   "name": "Employee TDS Search",
+   "module": "Payroll TDS",
+   "role": "Manager"
+  },
+  "payroll/taxexemptionproofuploaddates": {
+   "name": "TDS Proof Upload Dates",
+   "module": "Payroll TDS",
+   "role": "Manager"
+  },
+  "payroll/annualrent": {
+   "name": "Add House Rent for TDS",
+   "module": "Payroll TDS",
+   "role": "Employee"
+  },
+  "payroll/houseproperty": {
+   "name": "Add House Property for TDS",
+   "module": "Payroll TDS",
+   "role": "Employee"
+  },
+  "payroll/otherearnings": {
+   "name": "Add Earnings for TDS",
+   "module": "Payroll TDS",
+   "role": "Employee"
+  },
+  "payroll/tdsrules": {
+   "name": "Configure TDS Rules",
+   "module": "Payroll TDS",
+   "role": "Manager"
+  },
+  "payroll/earningapprovals": {
+   "name": "Earning Approvals for TDS",
+   "module": "Payroll TDS",
+   "role": "Manager"
+  },
+  "payroll/houseapprovals": {
+   "name": "House Property Approvals",
+   "module": "Payroll TDS",
+   "role": "Manager"
+  },
+  "payroll/annualrentbymanager": {
+   "name": "Add House Rent for TDS",
+   "module": "Payroll TDS",
+   "role": "Manager"
+  },
+  "payroll/housepropertybymanager": {
+   "name": "Add House Property for TDS",
+   "module": "Payroll TDS",
+   "role": "Manager"
+  },
+  "payroll/otherearningsbymanager": {
+   "name": "Add Earnings for TDS",
+   "module": "Payroll TDS",
+   "role": "Manager"
+  },
+  "payroll/annualhouserentapprovals": {
+   "name": "House Rent Approvals",
+   "module": "Payroll TDS",
+   "role": "Manager"
+  },
+  "payroll/addpreviouscompanypayment": {
+   "name": "Previous Company Payments",
+   "module": "Payroll TDS",
+   "role": "Employee"
+  },
+  "payroll/previouscompanypaymentapprovals": {
+   "name": "Previous Company Payment Approvals",
+   "module": "Payroll TDS",
+   "role": "Manager"
+  },
+  "payroll/paydays": {
+   "name": "Pay Days",
+   "module": "Payroll Management",
+   "role": "Admin"
+  },
+  "learning/employee/lmsemployeereviewer": {
+   "name": "Validator",
+   "module": "Learning Management",
+   "role": "Employee"
+  },
+  "learning/manager/lmscoursechecklist": {
+   "name": "Course Checklist",
+   "module": "Learning Management",
+   "role": "Manager"
+  },
+  "learning/hrmanager/lmscoursechecklist": {
+   "name": "Course Checklist",
+   "module": "Learning Management",
+   "role": "Manager"
+  },
+  "learning/instructor/lmscoursechecklist": {
+   "name": "Course Checklist",
+   "module": "Learning Management",
+   "role": "Employee"
+  },
+  "attendance/adminextradayspenalityreport": {
+   "name": "Extra Days and Penalties Report",
+   "module": "Attendance Management",
+   "role": "SuperAdmin"
+  },
+  "leavemanagement/approvallevels": {
+   "name": "Leave Approval Levels",
+   "module": "Leave Management",
+   "role": "Admin"
+  },
+  "ems/hr-letters": {
+   "name": "HR Letters",
+   "module": "Employee Management",
+   "role": "Manager"
+  },
+  "ems/warning-disciplinary-actions": {
+   "name": "Warning & Disciplinary Actions",
+   "module": "Employee Management",
+   "role": "Manager"
+  },
+  "payroll/addhourlypay": {
+   "name": "Add Employee Hourly Pay",
+   "module": "Payroll Management",
+   "role": "Manager"
+  },
+  "attendance/adminproductivehoursreport": {
+   "name": "Productive Hours Report",
+   "module": "Attendance Management",
+   "role": "SuperAdmin"
+  },
+  "attendance/hrmonthlydetailreport": {
+   "name": "Monthly Attendance Report",
+   "module": "Attendance Management",
+   "role": "Manager"
+  }
+ }
+}

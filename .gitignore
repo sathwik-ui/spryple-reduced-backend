@@ -1,0 +1,8 @@
+node_modules
+.env
+ecosystem.config.js
+cert.pem
+privkey.pem
+fcm_settings.json
+bot/kb/store/
+bot/data-store/
